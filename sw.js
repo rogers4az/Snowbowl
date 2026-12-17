@@ -3,9 +3,9 @@
 // the app's files the first time you open it, then serves those saved copies
 // whenever the network isn't available. (GPS itself never needs the internet.)
 
-const CACHE = 'snowbowl-v2';                       // change the number when you update the app
+const CACHE = 'snowbowl-v6';                       // change the number when you update the app
 const TILES = 'snowbowl-tiles';                    // satellite photos (kept across app updates)
-const FILES = ['./', 'index.html', 'manifest.json', 'icon.png'];
+const FILES = ['./', 'index.html', 'manifest.json', 'icon.png', 'trailmap.jpg'];
 
 // When installed: download and save all the app files.
 self.addEventListener('install', e => {
